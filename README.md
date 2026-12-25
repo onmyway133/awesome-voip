@@ -208,6 +208,8 @@ Learn about [Session Traversal Utilities for NAT](https://en.wikipedia.org/wiki/
 
 * [TURN server](http://turnserver.sourceforge.net)
 
+* [turn-doctor](https://github.com/AiLaoHuYu/turn-doctor): a browser-based TURN relay tester — sends a real TURN allocation against `turn:host:port` and reports whether the relay UDP port is unreachable or the allocation was refused (auth / realm / secret mismatch).
+
 ## ALG
 
 Learn about [Application Layer Gateway](http://Application Layer Gateway) and how it affects your SIP application. This component knows how to deal and modify your SIP message, so it might introduce unexpected behaviours.
