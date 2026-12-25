@@ -545,6 +545,8 @@ To reduce payload size, we need to encode and decode the audio and video package
 
 * [Developing with libopus (API reference)](http://www.opus-codec.org/docs/)
 
+* [pbx-g711-wav](https://github.com/Siim/pbx-g711-wav): TypeScript library that turns decoded audio into mono 8 kHz WAV files in G.711 A-law, G.711 mu-law or 16-bit PCM for 3CX, FreePBX, Asterisk, Yeastar, Grandstream, BroadWorks and Cisco Unity. Runs in browsers and Node, no dependencies, MIT
+
 ## Building pjsip for Windows Phone 8
 
 Windows Phone 8 introduces C++ component , changes in threading, VoIP and audio background mode. To do this I need to find another threadpool component and tweak openSSL a bit to make it compile on Windows Phone 8. I lost the source code so can’t upload the code to GitHub 😢. Also many links broke because Nokia was not here any more
