@@ -143,7 +143,6 @@ NAT solves the problem with lack of IP, but it causes lots of problem for SIP ap
 
 * [Introduction to Network Address Translation (NAT) and NAT Traversal](http://www.pjsip.org/pjnath/docs/html/group__nat__intro.htm)
 
-* [17NAS NAT Test](https://17nas.com/nat-test.php): Free online NAT type test; check your NAT type, public IP and connectivity for gaming, VoIP and P2P, no signup
 ## TCP
 
 Learn how TCP helps SIP in initiating session and to turn in TCP mode for package sending
@@ -243,6 +242,8 @@ Learn about voice quality, bandwidth and fixing delay in audio
 * [5 Curable Causes of Poor VoIP Call Quality](https://www.voip-info.org/5-curable-causes-of-poor-voip-call-quality)
 
 * [RTP, Jitter and audio quality in VoIP](https://kb.smartvox.co.uk/voip-sip/rtp-jitter-audio-quality-voip/): learn about the important of jitter and RTP
+
+* [Nardeboon jitter test](https://nardeboon.io/tools/jitter-test): Free browser test of ping, jitter and packet loss over UDP, at 50 packets a second, the rate of a call with 20 ms of audio per packet; no signup
 
 * [An Adaptive Codec Switching Scheme for SIP-based VoIP](https://www.comsys.rwth-aachen.de/fileadmin/papers/2012/2012-aktas-new2an-codecswitching.pdf): explain codec switching during call in SIP based VoIP
 
