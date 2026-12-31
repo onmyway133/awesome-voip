@@ -262,6 +262,8 @@ This is a very common problem in VoIP, sometimes we hear voice from the other an
 
 * [Echo suppression and cancellation](https://en.wikipedia.org/wiki/Echo_suppression_and_cancellation)
 
+* [Acoustic Echo Cancellation Interactive Lab](https://arcmira.com/speech-glossary/signals/acoustic-echo-cancellation): Interactive Web Audio simulator for adaptive echo cancellation, double-talk detection, and residual echo suppression
+
 * [Echo and Sidetone](https://www.voip-info.org/echo-and-sidetone): A telephone is a duplex device, meaning it is both transmitting and receiving on the same pair of wires. The phone network must ensure that not too much of the caller’s voice is fed back into his or her receiver
 
 * [VoIP Echo and how to correct it](https://www.voipmechanic.com/echo-technical.htm)
