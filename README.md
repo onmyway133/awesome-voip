@@ -103,6 +103,7 @@ Here are some of the articles and open sources made by me regarding VoIP, hope y
 * [FreeSWITCH Console](https://github.com/juki/freeswitch-console): web console for a running FreeSWITCH server, over its Event Socket. It shows registrations, gateways and calls live and explains why a call ended (hang-up cause, SIP status, the call's own log lines), which helps when learning how SIP calls fail. Has a demo mode with simulated switches
 
 * [AI Phone Assistant](https://github.com/dante01yoon/ai-phone-assistant): a personal call assistant built on Asterisk 20 (PJSIP, AudioSocket and AMI) and Gemini Live. It screens forwarded calls and can wait on hold, then bridge you in when a person answers. The [browser demo](https://dante01yoon.github.io/ai-phone-assistant/) replays a scripted call without an account. Developer preview, AGPL-3.0.
+* [Cisco voice translation rule tester](https://iptbuzz.github.io/cisco-voice-translation-rule-tester/): test Cisco voice translation rules against phone numbers in the browser. It shows which rule matches, what the number becomes and why the other rules did not match
 
 ## RFC
 
